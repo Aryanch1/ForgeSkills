@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forgeskills"
+version = "1.0.0"
+description = "Small composable engineering skills for coding agents, with a tool to list, search, install, validate and scaffold them."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+
+[project.scripts]
+forgeskills = "forgeskills.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
